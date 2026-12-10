@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/archit-dubey-a45b2437a/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://architdubey.onrender.com/">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:archit.tech07@gmail.com">
