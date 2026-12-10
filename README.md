@@ -164,13 +164,15 @@ print("Building something meaningful. 🚀")
 
 ---
 
-## `$ contribution_graph`
+## $ contribution_graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=architdubey07&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=architdubey07&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 </p>
 
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=architdubey07&theme=tokyonight" width="100%"/>
+</p>
 
 ## `$ connect_with_me`
 
